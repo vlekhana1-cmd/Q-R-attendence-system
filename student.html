@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Attendance</h1>
+
+<p><b>Subject:</b> <span id="subject"></span></p>
+<p><b>Section:</b> <span id="section"></span></p>
+<p><b>Date:</b> <span id="date"></span></p>
+<p><b>Time:</b> <span id="time"></span></p>
+
+<br>
+
+<label>Name</label><br>
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+
+<label>USN</label><br>
+<input type="text" id="usn" placeholder="Enter USN"><br><br>
+
+<button>Submit Attendance</button>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("subject").textContent = params.get("subject");
+document.getElementById("section").textContent = params.get("section");
+document.getElementById("date").textContent = params.get("date");
+document.getElementById("time").textContent = params.get("time");
+</script>
+
+</body>
+</html>
